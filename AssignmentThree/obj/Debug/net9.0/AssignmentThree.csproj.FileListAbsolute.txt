@@ -1,0 +1,15 @@
+C:\Users\somac\OneDrive\Desktop\Cohort 2\Third Assignment\AssignmentThree\bin\Debug\net9.0\AssignmentThree.exe
+C:\Users\somac\OneDrive\Desktop\Cohort 2\Third Assignment\AssignmentThree\bin\Debug\net9.0\AssignmentThree.deps.json
+C:\Users\somac\OneDrive\Desktop\Cohort 2\Third Assignment\AssignmentThree\bin\Debug\net9.0\AssignmentThree.runtimeconfig.json
+C:\Users\somac\OneDrive\Desktop\Cohort 2\Third Assignment\AssignmentThree\bin\Debug\net9.0\AssignmentThree.dll
+C:\Users\somac\OneDrive\Desktop\Cohort 2\Third Assignment\AssignmentThree\bin\Debug\net9.0\AssignmentThree.pdb
+C:\Users\somac\OneDrive\Desktop\Cohort 2\Third Assignment\AssignmentThree\obj\Debug\net9.0\AssignmentThree.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\somac\OneDrive\Desktop\Cohort 2\Third Assignment\AssignmentThree\obj\Debug\net9.0\AssignmentThree.AssemblyInfoInputs.cache
+C:\Users\somac\OneDrive\Desktop\Cohort 2\Third Assignment\AssignmentThree\obj\Debug\net9.0\AssignmentThree.AssemblyInfo.cs
+C:\Users\somac\OneDrive\Desktop\Cohort 2\Third Assignment\AssignmentThree\obj\Debug\net9.0\AssignmentThree.csproj.CoreCompileInputs.cache
+C:\Users\somac\OneDrive\Desktop\Cohort 2\Third Assignment\AssignmentThree\obj\Debug\net9.0\AssignmentThree.sourcelink.json
+C:\Users\somac\OneDrive\Desktop\Cohort 2\Third Assignment\AssignmentThree\obj\Debug\net9.0\AssignmentThree.dll
+C:\Users\somac\OneDrive\Desktop\Cohort 2\Third Assignment\AssignmentThree\obj\Debug\net9.0\refint\AssignmentThree.dll
+C:\Users\somac\OneDrive\Desktop\Cohort 2\Third Assignment\AssignmentThree\obj\Debug\net9.0\AssignmentThree.pdb
+C:\Users\somac\OneDrive\Desktop\Cohort 2\Third Assignment\AssignmentThree\obj\Debug\net9.0\AssignmentThree.genruntimeconfig.cache
+C:\Users\somac\OneDrive\Desktop\Cohort 2\Third Assignment\AssignmentThree\obj\Debug\net9.0\ref\AssignmentThree.dll
