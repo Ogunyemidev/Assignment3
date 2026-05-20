@@ -2,6 +2,7 @@
 using System.IO;
 using System.Runtime.InteropServices.Swift;
 using Initials;
+using EmployeeClass;
 namespace ThirdClass
 {
     class Program
@@ -49,6 +50,25 @@ namespace ThirdClass
 
             string reversedWord = WordReverse(input);
             Console.WriteLine($"Reversed word is {reversedWord}");
+            // Question 4
+            {
+                Employee employee3 = new Employee("Tosin Ogunyemi", "IT", 50000.3);
+                var newSalary = employee3.GiveRaise(10);
+                Console.WriteLine($"Tosin Ogunyemi's new salary after raise: {newSalary}");
+                Console.WriteLine(employee3.GetEmployeeInfo());
+            }
+            {
+                Employee employee2 = new Employee("John Doe", "Admin", 50000.3);
+                var newSalary = employee2.GiveRaise(15);
+                Console.WriteLine($"John Doe's new salary after raise: {newSalary}");
+                Console.WriteLine(employee2.GetEmployeeInfo());
+            }
+            {
+                Employee employee1 = new Employee("Abike Dabira", "HR", 50000.3);
+                var newSalary = employee1.GiveRaise(20);
+                Console.WriteLine($"Abike Dabira's new salary after raise: {newSalary}");
+                Console.WriteLine(employee1.GetEmployeeInfo());
+            }
         }
         static string WordReverse(string input)
         {
